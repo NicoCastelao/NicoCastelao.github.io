@@ -1,4 +1,5 @@
 <meta charset="utf-8">
+{{ with .Params.robots }}<meta name="robots" content="{{ . }}">{{ end }}
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Summary }}{{ . | plainify | truncate 160 }}{{ else }}{{ site.Params.description }}{{ end }}">

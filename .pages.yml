@@ -1,0 +1,57 @@
+# Configuración del editor Pages CMS (https://app.pagescms.org)
+media:
+  input: static/media
+  output: /media
+
+content:
+  - name: posts
+    label: Notas
+    type: collection
+    path: content/posts
+    filename: "{primary}.md"
+    exclude: [_index.md]
+    view:
+      fields: [title, date, draft]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Título
+        type: string
+        required: true
+      - name: date
+        label: Fecha
+        type: date
+        required: true
+      - name: tags
+        label: Temas
+        type: string
+        list: true
+      - name: summary
+        label: Resumen (aparece en la portada)
+        type: text
+      - name: draft
+        label: Borrador (no se publica)
+        type: boolean
+        default: true
+      - name: body
+        label: Texto (Markdown + LaTeX)
+        type: code
+        options:
+          format: markdown
+
+  - name: sobre
+    label: Sobre mí
+    type: file
+    path: content/sobre.md
+    fields:
+      - name: title
+        label: Título
+        type: string
+      - name: layout
+        type: string
+        hidden: true
+      - name: body
+        label: Texto
+        type: code
+        options:
+          format: markdown

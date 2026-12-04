@@ -106,3 +106,7 @@ a.no-underline:hover { text-decoration: none; }
 a.no-underline:hover .re-underline { text-decoration: underline; }
 .text-1p5 { font-size: 1.5em; }
 .text-0p75 { font-size: .75em; }
+
+/* Página de edición */
+a.btn-edit { display: inline-block; padding: .6em 1em; background: var(--navy); color: var(--bar-ink); border-radius: 4px; box-shadow: 0 5px 6px -5px #8fb4cc; text-decoration: none; min-height: 44px; }
+a.btn-edit:hover { background: var(--peach); text-decoration: none; }

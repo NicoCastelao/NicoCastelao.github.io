@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ $repo := "https://github.com/NicoCastee/NicoCastee.github.io" }}
+{{ $plantilla := "---\ntitle: \"Título de la nota\"\ndate: FECHA\ntags: []\nsummary: \"\"\ndraft: true\n---\n\nEl texto va acá. Fórmulas en línea: $x^2$. En bloque:\n\n$$\n\\int_0^1 f(x)\\,dx\n$$\n\nNota al pie[^1].\n\n[^1]: Texto de la nota al pie.\n" | replaceRE "FECHA" (now.Format "2006-01-02") }}
+<article id="main" class="content-container look-sheet article-pad-v">
+  <h1 id="title">Editar el blog</h1>
+  <p>Esta página no aparece en el menú. Para guardar cambios tenés que haber iniciado sesión en GitHub con tu cuenta; cada cambio se publica solo en uno o dos minutos.</p>
+
+  <h2>Editor visual</h2>
+  <p><a class="btn-edit" href="https://app.pagescms.org">Abrir el editor (Pages CMS)</a></p>
+  <p>Entrás con tu cuenta de GitHub y elegís el repositorio <code>NicoCastee.github.io</code>. Ahí ves la lista de notas, podés crear una nueva, editar el texto y los campos (título, fecha, temas, resumen, borrador) y subir imágenes o videos.</p>
+
+  <h2>Sin editor: directo en GitHub</h2>
+  {{ $q := querify "filename" "nueva-nota.md" "value" $plantilla | replaceRE "\\+" "%20" }}
+  <p><a class="btn-edit" href="{{ printf "%s/new/main/content/posts?%s" $repo $q | safeURL }}">Crear una nota nueva</a></p>
+  <p>Se abre un archivo con la plantilla cargada. Cambiá el nombre del archivo (por ejemplo <code>el-grupo-fundamental.md</code>), escribí, y tocá <b>Commit changes</b>.</p>
+
+  <h2>Notas</h2>
+  <ul class="list-unstyled list-of-titles">
+  {{ range where .Site.RegularPages "Section" "posts" }}
+    <li><a href="{{ $repo }}/edit/main/content/posts/{{ .File.LogicalName }}"><span class="post-title">{{ .Title }}</span><br><span class="post-meta">{{ .Date.Format "2006-01-02" }} · editar en GitHub</span></a></li>
+  {{ end }}
+  </ul>
+  <p class="post-meta">Los borradores (<code>draft: true</code>) no se publican, así que no aparecen en esta lista: buscalos en el editor o en la carpeta <a href="{{ $repo }}/tree/main/content/posts">content/posts</a>.</p>
+
+  <h2>Cómo se escribe una nota</h2>
+  <ul>
+    <li><b>Fórmulas:</b> <code>$x^2$</code> en línea y <code>$$ ... $$</code> en bloque (LaTeX).</li>
+    <li><b>Notas al pie:</b> <code>texto[^1]</code> y al final <code>[^1]: la nota</code>.</li>
+    <li><b>Videos:</b> subilos a <code>static/media</code> y escribí <code>{{ "{{< video \"/media/archivo.mp4\" >}}" }}</code>.</li>
+    <li><b>Imágenes:</b> <code>![descripción](/media/imagen.png)</code>.</li>
+    <li><b>Destacar una frase:</b> empezá la línea con <code>&gt;</code>.</li>
+    <li><b>Publicar:</b> cambiá <code>draft: true</code> a <code>draft: false</code> (o borrá la línea).</li>
+  </ul>
+</article>
+{{ end }}
