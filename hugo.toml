@@ -23,8 +23,6 @@ title = "Nico Castelao"
     block = [["$$", "$$"], ["\\[", "\\]"]]
     inline = [["$", "$"], ["\\(", "\\)"]]
 
-[markup.goldmark.extensions.footnote]
-  enable = true
 
 [outputs]
   home = ["HTML", "RSS"]
