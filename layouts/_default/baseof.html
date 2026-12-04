@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>{{ partial "head.html" . }}</head>
+<body class="sticky-nav{{ if .IsPage }} look-sheet-bkg{{ end }}">
+{{ partial "nav.html" . }}
+{{ block "main" . }}{{ end }}
+</body>
+</html>

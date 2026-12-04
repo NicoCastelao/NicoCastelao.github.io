@@ -1,0 +1,30 @@
+baseURL = "https://nicocastee.github.io/"
+languageCode = "es-ar"
+defaultContentLanguage = "es"
+title = "Nico Castelao"
+
+[params]
+  description = "Notas sobre ideas de matemática que voy aprendiendo en la carrera y que me fascinan."
+  substack = "https://nicocastelao.substack.com"
+  github = "https://github.com/NicoCastee"
+
+[taxonomies]
+  tag = "tags"
+
+[permalinks]
+  posts = "/:year/:month/:day/:slug/"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [["$$", "$$"], ["\\[", "\\]"]]
+    inline = [["$", "$"], ["\\(", "\\)"]]
+
+[markup.goldmark.extensions.footnote]
+  enable = true
+
+[outputs]
+  home = ["HTML", "RSS"]

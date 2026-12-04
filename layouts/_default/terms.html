@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section id="main" class="content-container article-pad-v">
+  <h1 id="title" style="margin-bottom:.75em">Por tema</h1>
+  <ul class="list-unstyled list-of-titles">
+  {{ range .Data.Terms.Alphabetical }}
+    <li><a href="{{ .Page.RelPermalink }}"><span class="post-title">#{{ .Page.Title }}</span><br><span class="post-meta">{{ .Count }} {{ if eq .Count 1 }}nota{{ else }}notas{{ end }}</span></a></li>
+  {{ end }}
+  </ul>
+</section>
+{{ end }}

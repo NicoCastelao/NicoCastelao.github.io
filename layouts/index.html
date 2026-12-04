@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section id="main" class="content-container article-pad-v">
+  <h1 id="title" style="margin-bottom:.75em">{{ site.Title }}</h1>
+  <div class="sidepull-container">
+    <div class="sidepull-side">
+      <ul class="sidebar-large">
+        <li><a href="{{ "/posts/" | relURL }}">Todas las notas</a></li>
+        <li><a href="{{ "/tags/" | relURL }}">Por tema</a></li>
+        <li><a href="{{ "/sobre/" | relURL }}">Sobre mí</a></li>
+      </ul>
+      <p>{{ site.Params.description }}</p>
+      <p><a href="{{ site.Params.substack }}">Substack</a> · <a href="{{ site.Params.github }}">GitHub</a></p>
+    </div>
+    <h2 class="sidepull-not-when-sidebar-shown">Notas recientes</h2>
+    {{ partial "postlist.html" (where site.RegularPages "Section" "posts") }}
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,6 @@
+{{ define "main" }}
+<section id="main" class="content-container article-pad-v">
+  <h1 id="title" style="margin-bottom:.75em">{{ if eq .Kind "term" }}#{{ .Title }}{{ else }}{{ .Title }}{{ end }}</h1>
+  {{ partial "postlist.html" .Pages }}
+</section>
+{{ end }}
