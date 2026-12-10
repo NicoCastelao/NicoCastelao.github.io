@@ -7,7 +7,6 @@
         <li><a href="{{ "/posts/" | relURL }}">Todas las notas</a></li>
         <li><a href="{{ "/sobre/" | relURL }}">Sobre mí</a></li>
       </ul>
-      <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
     </div>
     <h2 class="sidepull-not-when-sidebar-shown">Notas recientes</h2>
     {{ partial "postlist.html" (where site.RegularPages "Section" "posts") }}
