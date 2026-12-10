@@ -4,8 +4,8 @@ slug: "que-es-ser-real"
 aliases: ["/2026/12/10/las-formas-de-construir-los-reales/", "/2026/12/10/que-es-un-real/"]
 portada:
   src: "/images/que-es-ser-real/portada.jpg"
-  alt: "Tablilla babilónica de arcilla YBC 7289 con un cuadrado, sus diagonales y números cuneiformes"
-  credito: "Tablilla YBC 7289 (c. 1800–1600 a. C.): sobre la diagonal del cuadrado se lee 1;24,51,10 en base 60, o sea √2 ≈ 1,41421296. Foto: A. Urcia, Yale Peabody Museum (YBC 7289), CC0, vía Wikimedia Commons."
+  alt: "Demostración del teorema de Pitágoras con cuadrados de colores, de la edición de Euclides de Oliver Byrne"
+  credito: "Teorema de Pitágoras (Elementos, libro I, proposición 47) en la edición ilustrada de Oliver Byrne, The First Six Books of the Elements of Euclid (1847). Dominio público, vía Wikimedia Commons."
 date: 2026-12-10
 tags: ["análisis", "números reales", "fundamentos"]
 summary: "Todos nos ponemos de acuerdo en qué son los números racionales. Pero si nos preguntamos por números como π o √2, la respuesta es más bien una especificación. Y poder describir algo no es lo mismo que poder definirlo."
