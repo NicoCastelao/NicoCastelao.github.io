@@ -1,7 +1,7 @@
 <ul class="list-unstyled list-of-titles">
 {{ range . }}
   <li><a href="{{ .RelPermalink }}" class="{{ with .Params.portada }}con-foto{{ end }}">{{ with .Params.portada }}<img class="miniatura" src="{{ .src | relURL }}" alt="" loading="lazy">{{ end }}<span class="post-title">{{ .Title }}</span><br>
-  <span class="post-meta">{{ .Date.Format "2006-01-02" }}</span><br>
+  <span class="post-meta">{{ .Date.Format "2006-01-02" }}</span>
   <span class="post-summary">{{ with .Params.summary }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 300 }}{{ end }}</span></a></li>
 {{ end }}
 </ul>
