@@ -1,7 +1,11 @@
 ---
-title: "¿Qué es un real?"
-slug: "que-es-un-real"
-aliases: ["/2026/12/10/las-formas-de-construir-los-reales/"]
+title: "¿Qué es ser real?"
+slug: "que-es-ser-real"
+aliases: ["/2026/12/10/las-formas-de-construir-los-reales/", "/2026/12/10/que-es-un-real/"]
+portada:
+  src: "/images/que-es-ser-real/portada.jpg"
+  alt: "Campo ultraprofundo del Hubble: miles de galaxias sobre fondo negro"
+  credito: "Hubble Ultra Deep Field (2014): casi cada punto de luz es una galaxia. NASA, ESA, H. Teplitz y M. Rafelski (IPAC/Caltech), A. Koekemoer (STScI), R. Windhorst (ASU) y Z. Levay (STScI). Dominio público."
 date: 2026-12-10
 tags: ["análisis", "números reales", "fundamentos"]
 summary: "Todos nos ponemos de acuerdo en qué son los números racionales. Pero si nos preguntamos por números como π o √2, la respuesta es más bien una especificación. Y poder describir algo no es lo mismo que poder definirlo."
