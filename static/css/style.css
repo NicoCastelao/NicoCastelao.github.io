@@ -82,6 +82,9 @@ ul.right-links li { display: inline-block; margin-right: 1em; }
 .article-body h2, .article-body h3 { margin-top: 2em; margin-bottom: .5em; }
 hr { padding: 0; border: none; border-top: 1px solid #a9cbe0; margin: 2.5em 3em; }
 blockquote { border-left: #9fd3f2 .25em solid; padding: 0 1.25em; margin: 2em 0 2em 1em; }
+.env { margin: 1.75em 0; padding: .6em 1.1em; background: #fff; border-left: .25em solid #2a7ab8; box-shadow: 0 0 0 1px #cfe3f0 inset; border-radius: 0 6px 6px 0; }
+.env p { margin: .45em 0; }
+.env ol, .env ul { margin: .45em 0; }
 figure { margin: 2em auto; text-align: center; }
 figure video, figure img {
   display: block; margin: 0 auto; width: 100%; height: auto; max-height: 85vh;
