@@ -6,7 +6,7 @@ portada:
   alt: "Proyección estereográfica: esfera apoyada sobre el plano, con una circunferencia de la esfera y su imagen en el plano"
   credito: "Proyección estereográfica. Wikimedia Commons, CC BY-SA 4.0."
 tags: ["análisis complejo", "topología", "esfera de Riemann"]
-summary: "Imaginate que estás parado en un plano, como un estacionamiento vacío o como ℝ², y tenés un amigo parado en otro punto del mismo plano. Pero si te digo que te muevas hacia el infinito, ¿en qué dirección te movés?"
+summary: "Imaginate que estás parado en un plano, como un estacionamiento vacío o como ℝ², y tenés un amigo parado en otro punto. Para llegar hasta él, alcanza con caminar en su dirección. Pero si te digo que te muevas hacia el infinito, ¿en qué dirección te movés?"
 ---
 
 ---
