@@ -161,6 +161,10 @@ $$
 \pi = \left\{q\in\mathbb{Q}:q\lt 4\sum_{k=0}^{2n+1}\frac{(-1)^k}{2k+1}\,\text{ para algún }n\in\N\right\}
 $$
 
+Gráficamente, se construye $\sqrt2$ así:
+
+{{< video "/videos/las-formas-de-construir-los-reales/cortadura-raiz2.mp4" >}}
+
 Esta construcción de los reales nos permite demostrar algo muy inesperado. Sabemos que, en este contexto, $0=\{q\in \mathbb{Q}:q\lt 0\}$ y $2=\{q\in\mathbb{Q}:q\lt 2\}$. Por lo tanto, como $q\lt 0$ implica $q\lt 2$, podemos afirmar que
 
 $$
