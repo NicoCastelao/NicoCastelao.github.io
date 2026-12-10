@@ -1,5 +1,6 @@
 ---
-title: "Las formas de construir los reales"
+title: "¿Qué es un real?"
+aliases: ["/2026/12/10/las-formas-de-construir-los-reales/"]
 date: 2026-12-10
 tags: ["análisis", "números reales", "fundamentos"]
 summary: "Todos nos ponemos de acuerdo en qué son los números racionales. Pero si nos preguntamos por números como π o √2, la respuesta es más bien una especificación. Y poder describir algo no es lo mismo que poder definirlo."
