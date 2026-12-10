@@ -3,8 +3,8 @@ title: "La esfera de Riemann"
 date: 2026-09-01
 portada:
   src: "/images/la-esfera-de-riemann/portada.jpg"
-  alt: "Esfera de Riemann sobre el plano complejo, con la proyección estereográfica de dos puntos desde el polo P(∞)"
-  credito: "Proyección estereográfica del plano complejo sobre la esfera de Riemann. Imagen: Jean-Christophe Benoist, CC BY-SA 3.0, vía Wikimedia Commons."
+  alt: "Proyección estereográfica: esfera apoyada sobre el plano, con una circunferencia de la esfera y su imagen en el plano"
+  credito: "Proyección estereográfica. Wikimedia Commons, CC BY-SA 4.0."
 tags: ["análisis complejo", "topología", "esfera de Riemann"]
 summary: "Imaginate que estás parado en un plano, como un estacionamiento vacío o como ℝ², y tenés un amigo parado en otro punto del mismo plano. Pero si te digo que te muevas hacia el infinito, ¿en qué dirección te movés?"
 ---
