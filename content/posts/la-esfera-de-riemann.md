@@ -11,12 +11,6 @@ Imaginate que estás parado en un plano, como un estacionamiento vacío o como *
 
 Para responder esta pregunta, vamos a adentrarnos en la **Esfera de Riemann,** un concepto que transforma el plano complejo en una esfera donde los infinitos se unen en un mismo punto.
 
----
-
-Hola! Soy Nico Castelao, estudiante de Matemática y Economista, y estoy iniciando este espacio para hablar de ideas que voy aprendiendo en la carrera y que me fascinan. Está pensado como un lugar para compartir y aprender (prometo hacerlo muy visual), así que todas las sugerencias/comentarios/correcciones son más que bienvenidas.
-
-Pasemos a lo que nos reúne.
-
 ### ¿Qué es la esfera de Riemann?
 
 La esfera de Riemann, o el plano extendido, se define como[^1]

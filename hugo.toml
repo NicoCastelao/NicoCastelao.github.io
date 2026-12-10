@@ -2,11 +2,13 @@ baseURL = "https://nicocastee.github.io/"
 languageCode = "es-ar"
 defaultContentLanguage = "es"
 title = "Nico Castelao"
+disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "Notas sobre ideas de matemática que voy aprendiendo en la carrera y que me fascinan."
+  description = "Temas de matemática que me parecen interesantes."
   substack = "https://nicocastelao.substack.com"
   github = "https://github.com/NicoCastee"
+  email = "castelaonicolas1@gmail.com"
 
 [taxonomies]
   tag = "tags"
