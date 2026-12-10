@@ -123,7 +123,6 @@ a.no-underline:hover .re-underline { text-decoration: underline; }
 a.btn-edit { display: inline-block; padding: .6em 1em; background: var(--navy); color: var(--bar-ink); border-radius: 4px; box-shadow: 0 5px 6px -5px #8fb4cc; text-decoration: none; min-height: 44px; }
 a.btn-edit:hover { background: var(--peach); text-decoration: none; }
 
-footer.pie { text-align: center; color: var(--mute); font-size: .85em; padding: 2.5em 0 2em; }
-footer.pie span { color: var(--link); }
 #content > p:first-of-type::first-letter { float: left; font-size: 3.4em; line-height: .9; font-weight: 700; color: #6fbbe8; margin: .06em .12em 0 0; }
 .post-date { margin-bottom: .8em; }
+.list-of-titles .texto { display: block; overflow: hidden; }
