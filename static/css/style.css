@@ -81,7 +81,7 @@ ul.right-links li { display: inline-block; margin-right: 1em; }
 figure.portada { margin: 1.5em -1em 2.5em; }
 figure.portada img { display: block; width: 100%; height: auto; max-height: 60vh; object-fit: cover; border: 0; box-shadow: none; }
 .list-of-titles li a.con-foto { overflow: hidden; }
-.list-of-titles .miniatura { float: left; width: 7.5em; height: 7.5em; object-fit: contain; background: #fff; margin: 0 1.2em .5em 0; border-radius: 4px; }
+.list-of-titles .miniatura { float: right; width: 7.5em; height: 7.5em; object-fit: contain; background: #fff; margin: 0 0 .5em 1.2em; border-radius: 4px; }
 @media (max-width: 600px) { .list-of-titles .miniatura { width: 5em; height: 5em; } figure.portada { margin-left: 0; margin-right: 0; } }
 
 /* Notas */
