@@ -6,7 +6,6 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   description = "Temas de matemática que me parecen interesantes."
-  substack = "https://nicocastelao.substack.com"
   github = "https://github.com/NicoCastee"
   email = "castelaonicolas1@gmail.com"
 

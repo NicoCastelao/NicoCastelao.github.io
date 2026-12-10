@@ -2,12 +2,6 @@
 <section id="main" class="content-container article-pad-v">
   <h1 id="title" style="margin-bottom:.75em">{{ site.Title }}</h1>
   <div class="sidepull-container">
-    <div class="sidepull-side">
-      <ul class="sidebar-large">
-        <li><a href="{{ "/sobre/" | relURL }}">Sobre mí</a></li>
-      </ul>
-    </div>
-    <h2 class="sidepull-not-when-sidebar-shown">Notas recientes</h2>
     {{ partial "postlist.html" (where site.RegularPages "Section" "posts") }}
   </div>
 </section>
