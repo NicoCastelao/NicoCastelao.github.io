@@ -1,5 +1,6 @@
 ---
 title: "¿Qué es un real?"
+slug: "que-es-un-real"
 aliases: ["/2026/12/10/las-formas-de-construir-los-reales/"]
 date: 2026-12-10
 tags: ["análisis", "números reales", "fundamentos"]
