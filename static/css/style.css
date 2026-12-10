@@ -83,8 +83,8 @@ figure.portada img { display: block; width: 100%; height: auto; border: 0; box-s
 figure.portada + #content { margin-top: 0; }
 figure.portada + #content > hr:first-child { display: none; }
 .list-of-titles li a.con-foto { overflow: hidden; }
-.list-of-titles .miniatura { float: right; width: 7.5em; height: 7.5em; object-fit: contain; background: #fff; margin: 0 0 .5em 1.2em; border-radius: 4px; }
-@media (max-width: 600px) { .list-of-titles .miniatura { width: 5em; height: 5em; } figure.portada { float: none; width: auto; margin: 1em 0 1.5em; } }
+.list-of-titles .miniatura { float: right; width: 10.5em; height: 10.5em; object-fit: contain; background: #fff; margin: 0 0 .5em 1.2em; padding: 6px; border: 1px solid #d6e6f0; border-radius: 4px; box-shadow: 0 6px 14px -8px #8fb4cc; }
+@media (max-width: 600px) { .list-of-titles .miniatura { width: 6.5em; height: 6.5em; padding: 4px; } figure.portada { float: none; width: auto; margin: 1em 0 1.5em; } }
 
 /* Notas */
 .post-date, .post-tags, .post-tags a, .post-tags a:visited { color: var(--mute); }
