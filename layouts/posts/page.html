@@ -1,7 +1,7 @@
 {{ define "main" }}
 <article id="main" class="content-container look-sheet article-pad-v">
   <h1 id="title">{{ .Title }}</h1>
-  <div class="post-date">{{ .Date.Format "2006-01-02" }}</div>
+  <div class="post-date">{{ .Date | time.Format ":date_long" }} · {{ .ReadingTime }} min de lectura</div>
   {{ with .Params.portada }}<figure class="portada"><img src="{{ .src | relURL }}" alt="{{ .alt }}"></figure>{{ end }}
   <div id="content" class="article-body margin-top-2em">
     {{ .Content }}
