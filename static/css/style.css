@@ -45,7 +45,7 @@ img { max-width: 100%; }
 
 /* Barra de navegación */
 body.sticky-nav .navbar { position: sticky; top: 0; z-index: 1000; }
-.nav-bkg { color: var(--bar-ink); background: var(--navy); border-bottom: 3px solid var(--link); }
+.nav-bkg { color: var(--bar-ink); background: var(--navy); border-bottom: 10px solid var(--peach); box-shadow: none; }
 .nav-bkg-50 { color: var(--bar-ink); background: var(--peach); border-top: 3px solid var(--navy); }
 .drop-shadow { box-shadow: 0 5px 6px -5px #8fb4cc; }
 .pagewide-bar-padding { padding: .5em 1em; }
