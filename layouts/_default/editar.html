@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $repo := "https://github.com/NicoCastee/NicoCastee.github.io" }}
+{{ $repo := "https://github.com/NicoCastelao/nicocastelao.github.io" }}
 {{ $plantilla := "---\ntitle: \"Título de la nota\"\ndate: FECHA\ntags: []\nsummary: \"\"\ndraft: true\n---\n\nEl texto va acá. Fórmulas en línea: $x^2$. En bloque:\n\n$$\n\\int_0^1 f(x)\\,dx\n$$\n\nNota al pie[^1].\n\n[^1]: Texto de la nota al pie.\n" | replaceRE "FECHA" (now.Format "2006-01-02") }}
 <article id="main" class="content-container look-sheet article-pad-v">
   <h1 id="title">Editar el blog</h1>
@@ -7,7 +7,7 @@
 
   <h2>Editor visual</h2>
   <p><a class="btn-edit" href="https://app.pagescms.org">Abrir el editor (Pages CMS)</a></p>
-  <p>Entrás con tu cuenta de GitHub y elegís el repositorio <code>NicoCastee.github.io</code>. Ahí ves la lista de notas, podés crear una nueva, editar el texto y los campos (título, fecha, temas, resumen, borrador) y subir imágenes o videos.</p>
+  <p>Entrás con tu cuenta de GitHub y elegís el repositorio <code>nicocastelao.github.io</code>. Ahí ves la lista de notas, podés crear una nueva, editar el texto y los campos (título, fecha, temas, resumen, borrador) y subir imágenes o videos.</p>
 
   <h2>Sin editor: directo en GitHub</h2>
   {{ $q := querify "filename" "nueva-nota.md" "value" $plantilla | replaceRE "\\+" "%20" }}

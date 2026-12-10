@@ -1,4 +1,4 @@
-baseURL = "https://nicocastee.github.io/"
+baseURL = "https://nicocastelao.github.io/"
 languageCode = "es-ar"
 defaultContentLanguage = "es"
 title = "Épsilon menos"
@@ -7,7 +7,7 @@ disableKinds = ["taxonomy", "term"]
 [params]
   autor = "Nico Castelao"
   description = "Temas de matemática que me parecen interesantes."
-  github = "https://github.com/NicoCastee"
+  github = "https://github.com/NicoCastelao"
   email = "castelaonicolas1@gmail.com"
 
 [taxonomies]
