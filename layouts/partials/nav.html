@@ -1,8 +1,8 @@
 <div class="navbar nav-bkg"><nav class="content-container pagewide-bar-padding">
   <span class="divider">/ </span><a href="{{ "/" | relURL }}">{{ site.Params.autor }}</a>
-  {{ if .IsPage }}<span class="divider">/ </span><a href="{{ "/posts/" | relURL }}">Notas</a>{{ end }}
+  {{ if .IsPage }}<span class="divider">/ </span><a href="{{ "/" | relURL }}">Notas</a>{{ end }}
   <ul class="list-unstyled right-links">
-    <li><a href="{{ "/posts/" | relURL }}">Notas</a></li>
+    <li><a href="{{ "/" | relURL }}">Notas</a></li>
     <li><a href="{{ "/sobre/" | relURL }}">Sobre mí</a></li>
   </ul>
 </nav></div>
