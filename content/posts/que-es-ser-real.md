@@ -17,7 +17,7 @@ Todos nos ponemos de acuerdo en qué son los números racionales: $3$ son $3$ de
 
 A lo largo del siglo XIX el análisis se llenó de teoremas del estilo de "toda sucesión creciente y acotada converge", los cuales se paraban sobre la idea intuitiva de que la recta real no tiene agujeros. Pero el desarrollo de la teoría llegó a un punto en el que era inevitable tener que formalizar nuestra idea intuitiva sobre los números reales. Entonces, se crearon diversas formas de construir conjuntos que representan lo que consideramos un número real.
 
-En esta nota vamos a ver las tres formas, a mi gusto, más intuitivas e interesantes. La primera es mediante sucesiones racionales de Cauchy, la segunda es con subconjuntos de los racionales y la tercera con expansiones decimales. Por último, veremos que, aunque cada construcción es un objeto diferente, podemos afirmar que todos los modelos que existen de los números reales comparten todas las propiedades estructurales que nos interesan.
+En esta nota vamos a ver las tres formas, a mi gusto, más intuitivas e interesantes. La primera es mediante sucesiones racionales de Cauchy, la segunda es cortando los racionales y la tercera con expansiones decimales. Por último, veremos que, aunque cada construcción es un objeto diferente, podemos afirmar que todos los modelos que existen de los números reales comparten todas las propiedades estructurales que nos interesan.
 
 Allá vamos.
 
@@ -129,7 +129,7 @@ Ciertamente está bien definido pues no depende del representante. Además, vien
 
 Veamos que satisface la tricotomía. Supongamos que $b_n-a_n\mathrel{\rlap{\hspace{0.75em}/}\longrightarrow} 0$, es decir, que $(a_n)_n\neq(b_n)_n$. Como su resta es de Cauchy y no tiende a cero, entonces a partir de algún momento todos los términos serán positivos o negativos, y entonces tendremos $(a_n)_n\lt (b_n)_n$ o al revés.
 
-Resta confirmar que $\R$ satisfaga el axioma del supremo. Dado un conjunto $S\subseteq\R$ no vacío y acotado superiormente, podemos tomar $u_1\in\mathbb{Q}$ cota superior y $l_1\in\mathbb{Q}$ que no lo sea. Consideramos ahora su punto medio $m=(l_1+u_1)/2$. Si $m$ es cota superior, ponemos $u_2=m$ y $l_2=l_1$, si no, ponemos $l_2=m$ y $u_2=u_1$. Procediendo inductivamente llegamos a que $u_n-l_n\longrightarrow 0$, y entonces $L$, su clase de equivalencia, es el supremo.
+Resta confirmar que $\R$ satisfaga el axioma del supremo. Dado un conjunto $S\subseteq\R$ no vacío y acotado superiormente, podemos tomar $u_1\in\mathbb{Q}$ cota superior y $l_1\in\mathbb{Q}$ que no lo sea. Consideramos ahora su punto medio $m=(l_1+u_1)/2$. Si $m$ es cota superior, ponemos $u_2=m$ y $l_2=l_1$, si no, ponemos $l_2=m$ y $u_2=u_1$. Procediendo inductivamente llegamos a que $u_n-l_n\longrightarrow 0$, y entonces la clase de equivalencia de $(u_n)_n$ es el supremo.
 
 ### Cortaduras de Dedekind (1872)
 
@@ -274,7 +274,7 @@ De la definición se puede observar que $\varphi$ respeta la suma, el producto y
 
 <div class="env">
 
-**Teorema 1.** Sean $X,Z$ dos cuerpos ordenados completos. Luego, existe un único isomorfismo $\varphi:X\to Z$.
+**Teorema 1 (Unicidad de $\R$).** Sean $X,Z$ dos cuerpos ordenados completos. Luego, existe un único isomorfismo $\varphi:X\to Z$.
 
 </div>
 
