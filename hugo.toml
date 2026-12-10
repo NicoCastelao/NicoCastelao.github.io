@@ -1,10 +1,11 @@
 baseURL = "https://nicocastee.github.io/"
 languageCode = "es-ar"
 defaultContentLanguage = "es"
-title = "Nico Castelao"
+title = "Épsilon menos"
 disableKinds = ["taxonomy", "term"]
 
 [params]
+  autor = "Nico Castelao"
   description = "Temas de matemática que me parecen interesantes."
   github = "https://github.com/NicoCastee"
   email = "castelaonicolas1@gmail.com"
