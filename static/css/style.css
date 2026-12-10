@@ -125,3 +125,22 @@ a.btn-edit:hover { background: var(--peach); text-decoration: none; }
 
 .post-date { margin-bottom: .8em; }
 .list-of-titles .texto { display: block; overflow: hidden; }
+
+/* Portada en celular: tarjetas cuadradas en grilla de 2 columnas */
+@media (max-width: 600px) {
+  .list-of-titles { display: grid; grid-template-columns: 1fr 1fr; gap: .8em; }
+  .list-of-titles li a,
+  .list-of-titles li:first-child a {
+    height: 100%; box-sizing: border-box; padding: .6em .6em .8em;
+    background: #fff; border: 1px solid #d6e6f0; border-radius: 6px;
+    box-shadow: 0 6px 14px -10px #8fb4cc;
+  }
+  .list-of-titles li a.con-foto .miniatura {
+    float: none; display: block; width: 100%; height: auto; aspect-ratio: 1 / 1;
+    margin: 0 0 .5em; padding: 0; border: 0; box-shadow: none;
+  }
+  .list-of-titles .post-title { font-size: 1.05em; line-height: 1.25; }
+  .list-of-titles .texto br { display: none; }
+  .list-of-titles .post-meta { display: block; font-size: .75em; margin-top: .3em; }
+  .list-of-titles .post-summary { display: none; }
+}
